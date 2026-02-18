@@ -1,0 +1,7 @@
+{
+  "name": "Copy of POOL-ology Spring Sale Landing Page",
+  "description": "A high-conversion Elementor-style landing page for fiberglass pool sales, featuring Texas-practical copy and clean branding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
